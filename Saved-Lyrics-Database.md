@@ -1,3 +1,3 @@
 SmartLyrics handles saved lyrics using a simple DataTable saved as XML and separate text and image files. The DataTable (usually referenced as a database) acts as an index for all saved lyrics and contains other info such as track title, album, artist, header and cover URLs, Genius ID, etc.
 
-All those files are stored in the app's 'files' folder inside `Android/data/{packageName}`.
+All those files are stored in the app's 'files' folder inside `Android/data/{packageName}`. The DataTable is stored on disk with the name `.lyricsdatabase` as an XML file. Lyrics are HTML encoded and stored as `.lyrics` files, while header and cover images are stored on the `imagecache` folder with the ID suffixed with `-header` or `-cover` and .jpg extension.
